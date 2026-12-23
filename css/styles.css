@@ -126,12 +126,13 @@ h2, h3, legend { line-height: 1.1; text-wrap: balance; }
 
 /* ---------- Secciones y tarjetas ---------- */
 
-.section { padding: clamp(3rem, 7vw, 6rem) var(--gutter) 0; }
+/* Los tamaños dependen también del alto (svh): título y contenido deben caber juntos en un portátil */
+.section { padding: clamp(1.75rem, 7svh, 5rem) var(--gutter) 0; }
 
 .section-title {
   margin-bottom: .3em;
   color: var(--green);
-  font-size: clamp(3rem, 7.5vw, 8rem);
+  font-size: clamp(3rem, min(7.5vw, 13svh), 8rem);
   font-weight: 700;
   line-height: 1;
   letter-spacing: -.025em;
@@ -146,13 +147,13 @@ h2, h3, legend { line-height: 1.1; text-wrap: balance; }
 
 .intro {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 24rem);
+  grid-template-columns: minmax(0, 1fr) minmax(0, min(24rem, 36svh));
   gap: clamp(1.5rem, 5vw, 5rem);
   align-items: center;
-  padding: clamp(1.25rem, 3vw, 2.5rem);
+  padding: clamp(1.25rem, min(3vw, 4svh), 2.5rem);
 }
-.intro-text { display: grid; gap: 1.25rem; max-width: 42rem; font-size: 1.25rem; }
-.intro h3 { font-size: clamp(2rem, 4vw, 3.25rem); }
+.intro-text { display: grid; gap: clamp(.6rem, 2svh, 1.25rem); max-width: 46rem; font-size: 1.1875rem; line-height: 1.5; }
+.intro h3 { font-size: clamp(1.75rem, min(4vw, 6.5svh), 3.25rem); }
 
 .poster { border-radius: var(--radius); }
 .poster img { width: 100%; border: 4px solid var(--green); border-radius: var(--radius); }
@@ -234,6 +235,7 @@ h2, h3, legend { line-height: 1.1; text-wrap: balance; }
 
 /* Por defecto, las temporadas son un carrusel que se desliza con el dedo */
 .seasons { margin-inline: calc(var(--gutter) * -1); }
+.seasons .section-title { padding-inline: var(--gutter); }
 
 .seasons-track {
   display: flex;
@@ -266,9 +268,10 @@ h2, h3, legend { line-height: 1.1; text-wrap: balance; }
   position: sticky;
   top: var(--header-height);
   display: grid;
-  grid-template: minmax(0, 1fr) auto / minmax(0, 1fr);
+  grid-template: auto minmax(0, 1fr) auto / minmax(0, 1fr);
+  row-gap: clamp(.6rem, 2svh, 1.25rem);
   height: calc(100svh - var(--header-height));
-  padding-block: 1.5rem;
+  padding-block: clamp(.75rem, 2.5svh, 1.5rem);
   overflow: clip;
 }
 .is-pinned .seasons-track { gap: 0; padding: 0; overflow: visible; }
@@ -279,12 +282,16 @@ h2, h3, legend { line-height: 1.1; text-wrap: balance; }
   overflow: clip;
   perspective: 70rem;
 }
-.is-pinned .season-title span { font-size: min(17vw, 40svh); line-height: 1; translate: calc(var(--offset) * 45%) 0; }
+.is-pinned .season-title span { font-size: min(16vw, 34svh); line-height: 1; translate: calc(var(--offset) * 45%) 0; }
 .is-pinned .season { grid-template-columns: minmax(0, .75fr) minmax(0, 1.1fr) minmax(0, 1.25fr); }
 /* Con poca altura, un spoiler largo se desplaza dentro de la tarjeta en vez de cortarse */
 .is-pinned .season { grid-template-rows: minmax(0, 1fr); }
 .is-pinned .season-text { max-height: 100%; overflow-y: auto; }
 .is-pinned .trailer { rotate: y calc(var(--offset) * -40deg); }
+.is-pinned .section-title { margin: 0; font-size: clamp(2.75rem, min(6vw, 11svh), 6rem); }
+.is-pinned .seasons-nav { padding-top: 0; }
+.is-pinned .seasons-nav button { height: 2.5rem; }
+#temporadas:has(.is-pinned) { padding-top: 0; }
 .is-pinned .seasons-nav button { box-shadow: 0 0 0 2px var(--gray); }
 #temporadas:has(.is-pinned) + .cast { margin-top: 0; }
 
@@ -404,7 +411,7 @@ h2, h3, legend { line-height: 1.1; text-wrap: balance; }
   @media (prefers-reduced-motion: no-preference) {
     .hero img { animation: approach linear both; animation-timeline: scroll(); animation-range: 0 100svh; transform-origin: 78% 38%; }
     .ticker p { animation: ticker linear both; animation-timeline: view(); }
-    .section-title { animation: thicken linear both; animation-timeline: view(); animation-range: entry 20% cover 45%; }
+    .section-title:not(.is-pinned *) { animation: thicken linear both; animation-timeline: view(); animation-range: entry 20% cover 45%; }
     .portrait { animation: uncover linear both; animation-timeline: view(); animation-range: entry 10% entry 90%; }
     .intro, .section > .season, .vote { animation: grow linear both; animation-timeline: view(); animation-range: entry 0% entry 60%; }
   }

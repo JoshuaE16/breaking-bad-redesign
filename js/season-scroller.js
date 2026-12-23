@@ -1,7 +1,8 @@
 import { clamp, oncePerFrame, setAriaCurrent } from "./utils.js";
 
-const PINNED_LAYOUT = "(min-width: 75.01rem) and (min-height: 38rem) and (prefers-reduced-motion: no-preference)";
+const PINNED_LAYOUT = "(min-width: 75.01rem) and (min-height: 30rem) and (prefers-reduced-motion: no-preference)";
 const BACKGROUNDS = ["#f7df35", "#f7df35", "#c9b52b", "#1c5a2d", "#000"];
+const TITLE_COLORS = ["#29773e", "#29773e", "#1c5a2d", "#f7df35", "#f7df35"];
 const REST = 0.25;
 
 /** Convierte un avance continuo en pasos: cada temporada descansa antes de dar paso a la siguiente. */
@@ -19,10 +20,16 @@ export function initSeasonScroller(root) {
   const buttons = [...nav.children];
   const lastIndex = cards.length - 1;
   const pinnedLayout = matchMedia(PINNED_LAYOUT);
-  const background = root.animate({ backgroundColor: BACKGROUNDS }, { duration: lastIndex, fill: "both" });
+  const timing = { duration: lastIndex, fill: "both" };
+  const colorChanges = [
+    root.animate({ backgroundColor: BACKGROUNDS }, timing),
+    root.querySelector(".section-title").animate({ color: TITLE_COLORS }, timing),
+  ];
   let currentIndex = -1;
 
-  background.pause();
+  colorChanges.forEach((change) => change.pause());
+
+  const paintAt = (position) => colorChanges.forEach((change) => { change.currentTime = position; });
 
   // Distancia recorrida desde que la pista queda fijada bajo la cabecera.
   const scrolledDistance = () => parseFloat(getComputedStyle(pin).top) - root.getBoundingClientRect().top;
@@ -38,7 +45,7 @@ export function initSeasonScroller(root) {
     const progress = clamp(scrolledDistance() / pinDistance(), 0, 1);
     const position = restOnEachStep(progress * lastIndex);
     track.style.transform = `translateX(${-position * 100}%)`;
-    background.currentTime = position;
+    paintAt(position);
     cards.forEach((card, i) => card.style.setProperty("--offset", (i - position).toFixed(3)));
     setCurrent(Math.round(position));
   };
@@ -65,7 +72,7 @@ export function initSeasonScroller(root) {
     track.tabIndex = pinnedLayout.matches ? -1 : 0;
     if (!pinnedLayout.matches) {
       track.style.transform = "";
-      background.currentTime = 0;
+      paintAt(0);
     }
     update();
   };
