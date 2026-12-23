@@ -284,9 +284,18 @@ h2, h3, legend { line-height: 1.1; text-wrap: balance; }
 }
 .is-pinned .season-title span { font-size: min(16vw, 34svh); line-height: 1; translate: calc(var(--offset) * 45%) 0; }
 .is-pinned .season { grid-template-columns: minmax(0, .75fr) minmax(0, 1.1fr) minmax(0, 1.25fr); }
-/* Con poca altura, un spoiler largo se desplaza dentro de la tarjeta en vez de cortarse */
+/* Reserva para ventanas muy bajas o texto ampliado: se desplaza en vez de cortarse */
 .is-pinned .season { grid-template-rows: minmax(0, 1fr); }
-.is-pinned .season-text { max-height: 100%; overflow-y: auto; }
+.is-pinned .season-text { max-height: 100%; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--black) transparent; }
+
+/* Al abrir los spoilers, el texto ocupa el sitio del tráiler para leerse sin barra de scroll */
+.is-pinned .season { transition: grid-template-columns .45s cubic-bezier(.2, .8, .2, 1); }
+.is-pinned .season:has(.spoiler[open]) { grid-template-columns: minmax(0, .55fr) minmax(0, 2.4fr) minmax(0, 1fr); }
+.is-pinned .season:has(.spoiler[open]) .season-text { max-width: none; line-height: 1.5; }
+@media (max-height: 45rem) {
+  /* En pantallas bajas, el resumen deja su lugar a la versión completa */
+  .is-pinned .season:has(.spoiler[open]) .facts + p { display: none; }
+}
 .is-pinned .trailer { rotate: y calc(var(--offset) * -40deg); }
 .is-pinned .section-title { margin: 0; font-size: clamp(2.75rem, min(6vw, 11svh), 6rem); }
 .is-pinned .seasons-nav { padding-top: 0; }
