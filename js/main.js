@@ -5,7 +5,7 @@ import { initVote } from "./vote.js";
 initTrailers(document.querySelectorAll(".trailer-link"));
 initCharacterFilter({
   controls: document.querySelector(".filters"),
-  characters: document.querySelectorAll(".character-list li"),
-  status: document.querySelector("#personajes-estado"),
+  characters: document.querySelectorAll(".cast-list li"),
+  status: document.querySelector("#reparto-estado"),
 });
 initVote(document.querySelector("#voto"));

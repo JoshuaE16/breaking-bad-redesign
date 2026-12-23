@@ -2,16 +2,16 @@
 
 Web no oficial sobre *Breaking Bad*: las cinco temporadas, sus personajes, *Better Call Saul* y *El Camino*, con los spoilers cerrados hasta que el lector los abre.
 
-La primera versión fue un trabajo de clase en equipo (1.º de DAW, 2024). Esta es una versión nueva: diseño, textos y código se han hecho desde cero.
+La primera versión fue un trabajo de clase en equipo (1.º de DAW, 2024). Este rediseño conserva su personalidad y rehace la estructura, los textos y el código.
 
 ## Diseño
 
-La idea visual es el papel indicador de pH: cada temporada es una tira que se vuelve más ácida a medida que Walter se aleja de quien era. No se usan fotos, logotipo ni música de la serie.
+Se mantiene la identidad de la web original: portada amarilla, cabecera negra, títulos verdes, tarjetas grises redondeadas y tipografía Oswald. Cualquier cambio visual debe partir de esa base.
 
 ## Técnica
 
 - HTML, CSS y JavaScript (módulos ES), sin dependencias ni compilación.
-- Funciona sin JavaScript: los tráilers son enlaces, los personajes se ven todos y los spoilers usan `<details>`.
+- Funciona sin JavaScript: los tráilers son enlaces, el reparto se ve completo y los spoilers usan `<details>`.
 - YouTube no se carga hasta que se abre un tráiler.
 - Adaptada a móvil, navegable con teclado y respeta `prefers-reduced-motion`.
 
@@ -31,8 +31,9 @@ css/styles.css
 js/main.js               arranque
 js/trailers.js           reproductor bajo demanda
 js/character-filter.js   filtro de personajes
-js/vote.js               voto guardado en localStorage
-assets/fonts/            Sofia Sans (licencia OFL)
+js/vote.js               votos guardados en localStorage
+assets/fonts/            Oswald (licencia OFL)
+assets/images/           imágenes de la serie, propiedad de sus titulares
 ```
 
 ## Aviso

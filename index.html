@@ -9,9 +9,9 @@
   <meta property="og:description" content="Las cinco temporadas y sus personajes, con los spoilers siempre cerrados.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
-  <meta name="theme-color" content="#e9efee">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="preload" href="assets/fonts/oswald-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
   <script type="module" src="js/main.js"></script>
 </head>
@@ -19,214 +19,266 @@
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
   <header class="site-header">
-    <a class="site-name" href="#inicio">Guía de un fan</a>
+    <a class="logo" href="#inicio"><img src="assets/images/logo.jpg" width="241" height="169" alt="Breaking Bad, inicio"></a>
     <nav class="site-nav" aria-label="Secciones">
+      <a href="#serie">La serie</a>
       <a href="#temporadas">Temporadas</a>
-      <a href="#personajes">Personajes</a>
-      <a href="#universo">Más allá de la serie</a>
-      <a href="#proyecto">El proyecto</a>
+      <a href="#reparto">Reparto</a>
+      <a href="#extra">Contenido extra</a>
+      <a href="#voto">Tu voto</a>
     </nav>
+    <a class="button" href="#proyecto">El proyecto</a>
   </header>
 
   <main id="contenido">
     <section class="hero" id="inicio">
-      <div class="hero-text">
-        <h1>Breaking Bad</h1>
-        <p class="lead">Un profesor de química con un diagnóstico terminal empieza a fabricar metanfetamina para dejar dinero a su familia. Vince Gilligan contó esa historia en 62 episodios, entre 2008 y 2013.</p>
-        <p>Aquí tienes las cinco temporadas y sus personajes. Los spoilers están cerrados hasta que tú los abras.</p>
-      </div>
-
-      <figure class="indicator">
-        <ol class="strips">
-          <li><a class="strip" data-season="1" href="#temporada-1"><span class="visually-hidden">Temporada </span>1</a></li>
-          <li><a class="strip" data-season="2" href="#temporada-2"><span class="visually-hidden">Temporada </span>2</a></li>
-          <li><a class="strip" data-season="3" href="#temporada-3"><span class="visually-hidden">Temporada </span>3</a></li>
-          <li><a class="strip" data-season="4" href="#temporada-4"><span class="visually-hidden">Temporada </span>4</a></li>
-          <li><a class="strip" data-season="5" href="#temporada-5"><span class="visually-hidden">Temporada </span>5</a></li>
-        </ol>
-        <figcaption>Cada tira de papel indicador es una temporada. Cuanto más ácida, más lejos queda el Walter del principio.</figcaption>
-      </figure>
+      <h1 class="visually-hidden">Breaking Bad, guía de un fan</h1>
+      <img src="assets/images/portada.webp" width="1920" height="1080" alt="Primer plano de Walter White, con gafas y perilla, sobre fondo amarillo" fetchpriority="high">
     </section>
 
-    <section class="seasons" id="temporadas" aria-labelledby="temporadas-titulo">
-      <h2 class="section-title" id="temporadas-titulo">Las cinco temporadas</h2>
-
-      <article class="season" id="temporada-1" data-season="1" aria-labelledby="t1">
-        <p class="season-number" aria-hidden="true"><span>1</span></p>
-        <div class="season-body">
-          <h3 id="t1">Temporada 1</h3>
-          <p class="season-facts">2008, 7 episodios</p>
-          <p>Walter White da clases en un instituto de Albuquerque y completa el sueldo en un lavadero de coches. Cuando le diagnostican un cáncer de pulmón, busca a Jesse Pinkman, un antiguo alumno que conoce el mercado de la droga, y le propone fabricar juntos.</p>
-          <details class="spoiler">
-            <summary>Leer con spoilers</summary>
-            <p>Los primeros compradores intentan matarlos y Walter acaba matando a Krazy-8, su primera decisión sin retorno. Necesitan un distribuidor con más alcance y lo encuentran en Tuco Salamanca, tan rentable como imprevisible.</p>
-          </details>
-          <div class="trailer"><a class="trailer-link" href="https://www.youtube.com/watch?v=HhesaQXLuRY" data-video-id="HhesaQXLuRY" data-video-title="Tráiler de la temporada 1">Ver el tráiler</a></div>
-        </div>
-      </article>
-
-      <article class="season" id="temporada-2" data-season="2" aria-labelledby="t2">
-        <p class="season-number" aria-hidden="true"><span>2</span></p>
-        <div class="season-body">
-          <h3 id="t2">Temporada 2</h3>
-          <p class="season-facts">2009, 13 episodios</p>
-          <p>El negocio crece y las mentiras en casa también. Hank, cuñado de Walter y agente de la DEA, sigue el rastro de una metanfetamina azul de una pureza que nunca había visto. Jesse conoce a Jane, su vecina, y aparece un abogado llamado Saul Goodman.</p>
-          <details class="spoiler">
-            <summary>Leer con spoilers</summary>
-            <p>Walter ve a Jane ahogarse durante una sobredosis y no la ayuda. El padre de ella, controlador aéreo, vuelve al trabajo hundido por el duelo y dos aviones chocan sobre la ciudad.</p>
-          </details>
-          <div class="trailer"><a class="trailer-link" href="https://www.youtube.com/watch?v=zfyd2D3-Koo" data-video-id="zfyd2D3-Koo" data-video-title="Tráiler de la temporada 2">Ver el tráiler</a></div>
-        </div>
-      </article>
-
-      <article class="season" id="temporada-3" data-season="3" aria-labelledby="t3">
-        <p class="season-number" aria-hidden="true"><span>3</span></p>
-        <div class="season-body">
-          <h3 id="t3">Temporada 3</h3>
-          <p class="season-facts">2010, 13 episodios</p>
-          <p>Walter quiere dejarlo, pero Gus Fring, dueño de una cadena de restaurantes de pollo, le ofrece un laboratorio profesional y un sueldo enorme. Mientras tanto, dos primos de Tuco cruzan la frontera buscando a alguien.</p>
-          <details class="spoiler">
-            <summary>Leer con spoilers</summary>
-            <p>Skyler descubre a qué se dedica su marido y le pide el divorcio. Los primos atacan a Hank, que sobrevive malherido. Cuando Gus decide prescindir de Walter, este manda a Jesse a matar a Gale, el único químico que podía sustituirlo.</p>
-          </details>
-          <div class="trailer"><a class="trailer-link" href="https://www.youtube.com/watch?v=cR2K5-5M0XE" data-video-id="cR2K5-5M0XE" data-video-title="Tráiler de la temporada 3">Ver el tráiler</a></div>
-        </div>
-      </article>
-
-      <article class="season" id="temporada-4" data-season="4" aria-labelledby="t4">
-        <p class="season-number" aria-hidden="true"><span>4</span></p>
-        <div class="season-body">
-          <h3 id="t4">Temporada 4</h3>
-          <p class="season-facts">2011, 13 episodios</p>
-          <p>Walter y Gus trabajan juntos y se temen. Gus empieza a ganarse a Jesse con la ayuda de Mike, su hombre de confianza, y Walter comprende que en cuanto deje de ser imprescindible estará muerto.</p>
-          <details class="spoiler">
-            <summary>Leer con spoilers</summary>
-            <p>Walter envenena a un niño para recuperar a Jesse y convence a Héctor Salamanca de que se sacrifique: una bomba en su silla de ruedas mata a Gus en la residencia de ancianos.</p>
-          </details>
-          <div class="trailer"><a class="trailer-link" href="https://www.youtube.com/watch?v=WcUmzPcQEJo" data-video-id="WcUmzPcQEJo" data-video-title="Tráiler de la temporada 4">Ver el tráiler</a></div>
-        </div>
-      </article>
-
-      <article class="season" id="temporada-5" data-season="5" aria-labelledby="t5">
-        <p class="season-number" aria-hidden="true"><span>5</span></p>
-        <div class="season-body">
-          <h3 id="t5">Temporada 5</h3>
-          <p class="season-facts">2012 y 2013, 16 episodios</p>
-          <p>Sin nadie por encima, Walter monta su propia operación y se hace llamar Heisenberg. Ya no necesita el dinero. Lo que queda por ver es cuánto está dispuesto a perder y quién lo descubrirá primero.</p>
-          <details class="spoiler">
-            <summary>Leer con spoilers</summary>
-            <p>Hank ata cabos y muere en el desierto a manos de la banda de Jack, que se queda con casi todo el dinero y esclaviza a Jesse. Walter vuelve de su escondite, lo libera y muere en un laboratorio, herido por su propia trampa.</p>
-          </details>
-          <div class="trailer"><a class="trailer-link" href="https://www.youtube.com/watch?v=3oFofYisAko" data-video-id="3oFofYisAko" data-video-title="Tráiler de la temporada 5">Ver el tráiler</a></div>
-        </div>
-      </article>
-    </section>
-
-    <section class="characters" id="personajes" aria-labelledby="personajes-titulo">
-      <div class="characters-head">
-        <h2 class="section-title" id="personajes-titulo">Quién es quién</h2>
-        <div class="filters" role="group" aria-label="Filtrar personajes por su relación con Walter" hidden>
-          <button type="button" data-filter="todos" aria-pressed="true">Todos</button>
-          <button type="button" data-filter="familia" aria-pressed="false">Familia</button>
-          <button type="button" data-filter="socios" aria-pressed="false">Socios</button>
-          <button type="button" data-filter="rivales" aria-pressed="false">Rivales</button>
-        </div>
-        <p class="visually-hidden" id="personajes-estado" role="status"></p>
-      </div>
-
-      <ul class="character-list">
-        <li data-groups="familia">
-          <h3>Walter White</h3>
-          <p>Químico brillante y profesor frustrado. Dice que todo lo hace por su familia.</p>
-          <p class="actor">Bryan Cranston</p>
-        </li>
-        <li data-groups="socios">
-          <h3>Jesse Pinkman</h3>
-          <p>Exalumno de Walter y su primer socio. Es quien más carga con la culpa.</p>
-          <p class="actor">Aaron Paul</p>
-        </li>
-        <li data-groups="familia">
-          <h3>Skyler White</h3>
-          <p>Mujer de Walter. Lleva las cuentas y nota antes que nadie que no cuadran.</p>
-          <p class="actor">Anna Gunn</p>
-        </li>
-        <li data-groups="familia rivales">
-          <h3>Hank Schrader</h3>
-          <p>Agente de la DEA y cuñado de Walter. Persigue a Heisenberg sin saber que cena con él.</p>
-          <p class="actor">Dean Norris</p>
-        </li>
-        <li data-groups="socios">
-          <h3>Saul Goodman</h3>
-          <p>Abogado de anuncio barato con un contacto para cada problema.</p>
-          <p class="actor">Bob Odenkirk</p>
-        </li>
-        <li data-groups="socios rivales">
-          <h3>Gus Fring</h3>
-          <p>Empresario modélico de cara al público y el distribuidor más prudente del suroeste.</p>
-          <p class="actor">Giancarlo Esposito</p>
-        </li>
-        <li data-groups="socios">
-          <h3>Mike Ehrmantraut</h3>
-          <p>Expolicía que resuelve los problemas de Gus con mucha calma y pocas palabras.</p>
-          <p class="actor">Jonathan Banks</p>
-        </li>
-        <li data-groups="rivales">
-          <h3>Héctor Salamanca</h3>
-          <p>Antiguo jefe del cártel. No puede hablar y se comunica con un timbre.</p>
-          <p class="actor">Mark Margolis</p>
-        </li>
-        <li data-groups="socios">
-          <h3>Todd Alquist</h3>
-          <p>Educado, servicial y sin ningún remordimiento. Llega en la última temporada.</p>
-          <p class="actor">Jesse Plemons</p>
-        </li>
-      </ul>
-    </section>
-
-    <section class="universe" id="universo" aria-labelledby="universo-titulo">
-      <h2 class="section-title" id="universo-titulo">Más allá de la serie</h2>
-      <div class="works">
-        <article class="work">
-          <h3>Better Call Saul</h3>
-          <p class="season-facts">2015 a 2022, 6 temporadas</p>
-          <p>Antes de ser Saul Goodman se llamaba Jimmy McGill y quería ser un buen abogado. La precuela cuenta cómo dejó de intentarlo, entre la sombra de su hermano Chuck y su historia con Kim Wexler. También explica de dónde sale Mike.</p>
-          <p>Se puede ver sin conocer la serie original, aunque se disfruta más después.</p>
-          <div class="trailer"><a class="trailer-link" href="https://www.youtube.com/watch?v=NWbrE9HxucA" data-video-id="NWbrE9HxucA" data-video-title="Tráiler de Better Call Saul">Ver el tráiler</a></div>
-        </article>
-        <article class="work">
-          <h3>El Camino</h3>
-          <p class="season-facts">2019, película</p>
-          <p>Empieza justo donde termina el último episodio, así que déjala para el final. Vince Gilligan escribe y dirige este epílogo sobre un personaje que intenta empezar de cero.</p>
-          <div class="trailer"><a class="trailer-link" href="https://www.youtube.com/watch?v=Bi3mMWw_cJ4" data-video-id="Bi3mMWw_cJ4" data-video-title="Tráiler de El Camino">Ver el tráiler</a></div>
-        </article>
-      </div>
-
-      <form class="vote" id="voto" hidden>
-        <fieldset>
-          <legend>¿Con qué temporada te quedas?</legend>
-          <div class="vote-options">
-            <label data-season="1"><input type="radio" name="temporada" value="1"><span>1</span></label>
-            <label data-season="2"><input type="radio" name="temporada" value="2"><span>2</span></label>
-            <label data-season="3"><input type="radio" name="temporada" value="3"><span>3</span></label>
-            <label data-season="4"><input type="radio" name="temporada" value="4"><span>4</span></label>
-            <label data-season="5"><input type="radio" name="temporada" value="5"><span>5</span></label>
+    <div class="page">
+      <section class="section" id="serie" aria-labelledby="serie-titulo">
+        <h2 class="section-title" id="serie-titulo">La serie</h2>
+        <div class="card intro">
+          <div class="intro-text">
+            <h3>Un profesor de química, un diagnóstico y una mala decisión</h3>
+            <p><strong>Walter White</strong> da clases en Albuquerque, Nuevo México. Cuando le diagnostican un cáncer de pulmón, empieza a fabricar metanfetamina para dejar dinero a su familia.</p>
+            <p>Vince Gilligan contó en 62 episodios, entre 2008 y 2013, cómo ese hombre corriente se convierte en Heisenberg. Cada decisión le cuesta un poco más que la anterior, a él y a todos los que tiene cerca.</p>
+            <p>Aquí tienes las cinco temporadas y sus personajes. Los spoilers están cerrados hasta que tú los abras.</p>
+            <a class="button button-green" href="#temporadas">Ver las temporadas</a>
           </div>
-        </fieldset>
-        <p class="vote-status" role="status">Tu elección se guarda solo en este navegador.</p>
-      </form>
-    </section>
+          <img class="poster" src="assets/images/cartel.webp" width="800" height="1200" loading="lazy" alt="Cartel de la serie: Walter White sentado con un mono amarillo entre bidones verdes y fajos de billetes">
+        </div>
+      </section>
 
-    <section class="project" id="proyecto" aria-labelledby="proyecto-titulo">
-      <h2 class="section-title" id="proyecto-titulo">El proyecto</h2>
-      <div class="project-text">
-        <p>La primera versión fue un trabajo de clase en equipo, en 2024, durante el primer curso de DAW. Eran nueve páginas de HTML y CSS con la cabecera repetida en cada una, y en el móvil los textos se pisaban.</p>
-        <p>Esta es una versión nueva, con otro diseño, otros textos y otro código. Usa HTML, CSS y JavaScript sin librerías, se lee en cualquier pantalla, se maneja con teclado y no carga nada de YouTube hasta que abres un tráiler.</p>
-        <p><a href="https://github.com/JoshuaE16">Joshua Mafla en GitHub</a></p>
-      </div>
-    </section>
+      <section class="section" id="temporadas" aria-labelledby="temporadas-titulo">
+        <h2 class="section-title" id="temporadas-titulo">Temporadas</h2>
+
+        <article class="card season" id="temporada-1" aria-labelledby="t1">
+          <h3 class="season-title" id="t1">Temporada <span>1</span></h3>
+          <div class="season-text">
+            <p class="facts">2008, 7 episodios</p>
+            <p>Walter White da clases en un instituto de Albuquerque y completa el sueldo en un lavadero de coches. Cuando le diagnostican un cáncer de pulmón, busca a Jesse Pinkman, un antiguo alumno que conoce el mercado de la droga, y le propone fabricar juntos.</p>
+            <details class="spoiler">
+              <summary>Leer con spoilers</summary>
+              <p>Los primeros compradores intentan matarlos y Walter acaba matando a Krazy-8, su primera decisión sin retorno. Necesitan un distribuidor con más alcance y lo encuentran en Tuco Salamanca, tan rentable como imprevisible.</p>
+            </details>
+          </div>
+          <div class="trailer"><a class="trailer-link" href="https://www.youtube.com/watch?v=HhesaQXLuRY" data-video-id="HhesaQXLuRY" data-video-title="Tráiler de la temporada 1"><span class="visually-hidden">Tráiler de la temporada 1</span><img src="assets/images/trailer-1.webp" width="960" height="540" loading="lazy" alt=""><span aria-hidden="true">Ver el tráiler</span></a></div>
+        </article>
+
+        <article class="card season" id="temporada-2" aria-labelledby="t2">
+          <h3 class="season-title" id="t2">Temporada <span>2</span></h3>
+          <div class="season-text">
+            <p class="facts">2009, 13 episodios</p>
+            <p>El negocio crece y las mentiras en casa también. Hank, cuñado de Walter y agente de la DEA, sigue el rastro de una metanfetamina azul de una pureza que nunca había visto. Jesse conoce a Jane, su vecina, y aparece un abogado llamado Saul Goodman.</p>
+            <details class="spoiler">
+              <summary>Leer con spoilers</summary>
+              <p>Walter ve a Jane ahogarse durante una sobredosis y no la ayuda. El padre de ella, controlador aéreo, vuelve al trabajo hundido por el duelo y dos aviones chocan sobre la ciudad.</p>
+            </details>
+          </div>
+          <div class="trailer"><a class="trailer-link" href="https://www.youtube.com/watch?v=zfyd2D3-Koo" data-video-id="zfyd2D3-Koo" data-video-title="Tráiler de la temporada 2"><span class="visually-hidden">Tráiler de la temporada 2</span><img src="assets/images/trailer-2.webp" width="960" height="540" loading="lazy" alt=""><span aria-hidden="true">Ver el tráiler</span></a></div>
+        </article>
+
+        <article class="card season" id="temporada-3" aria-labelledby="t3">
+          <h3 class="season-title" id="t3">Temporada <span>3</span></h3>
+          <div class="season-text">
+            <p class="facts">2010, 13 episodios</p>
+            <p>Walter quiere dejarlo, pero Gus Fring, dueño de una cadena de restaurantes de pollo, le ofrece un laboratorio profesional y un sueldo enorme. Mientras tanto, dos primos de Tuco cruzan la frontera buscando a alguien.</p>
+            <details class="spoiler">
+              <summary>Leer con spoilers</summary>
+              <p>Skyler descubre a qué se dedica su marido y le pide el divorcio. Los primos atacan a Hank, que sobrevive malherido. Cuando Gus decide prescindir de Walter, este manda a Jesse a matar a Gale, el único químico que podía sustituirlo.</p>
+            </details>
+          </div>
+          <div class="trailer"><a class="trailer-link" href="https://www.youtube.com/watch?v=cR2K5-5M0XE" data-video-id="cR2K5-5M0XE" data-video-title="Tráiler de la temporada 3"><span class="visually-hidden">Tráiler de la temporada 3</span><img src="assets/images/trailer-3.webp" width="960" height="540" loading="lazy" alt=""><span aria-hidden="true">Ver el tráiler</span></a></div>
+        </article>
+
+        <article class="card season" id="temporada-4" aria-labelledby="t4">
+          <h3 class="season-title" id="t4">Temporada <span>4</span></h3>
+          <div class="season-text">
+            <p class="facts">2011, 13 episodios</p>
+            <p>Walter y Gus trabajan juntos y se temen. Gus empieza a ganarse a Jesse con la ayuda de Mike, su hombre de confianza, y Walter comprende que en cuanto deje de ser imprescindible estará muerto.</p>
+            <details class="spoiler">
+              <summary>Leer con spoilers</summary>
+              <p>Walter envenena a un niño para recuperar a Jesse y convence a Héctor Salamanca de que se sacrifique: una bomba en su silla de ruedas mata a Gus en la residencia de ancianos.</p>
+            </details>
+          </div>
+          <div class="trailer"><a class="trailer-link" href="https://www.youtube.com/watch?v=WcUmzPcQEJo" data-video-id="WcUmzPcQEJo" data-video-title="Tráiler de la temporada 4"><span class="visually-hidden">Tráiler de la temporada 4</span><img src="assets/images/trailer-4.webp" width="960" height="540" loading="lazy" alt=""><span aria-hidden="true">Ver el tráiler</span></a></div>
+        </article>
+
+        <article class="card season" id="temporada-5" aria-labelledby="t5">
+          <h3 class="season-title" id="t5">Temporada <span>5</span></h3>
+          <div class="season-text">
+            <p class="facts">2012 y 2013, 16 episodios</p>
+            <p>Sin nadie por encima, Walter monta su propia operación y se hace llamar Heisenberg. Ya no necesita el dinero. Lo que queda por ver es cuánto está dispuesto a perder y quién lo descubrirá primero.</p>
+            <details class="spoiler">
+              <summary>Leer con spoilers</summary>
+              <p>Hank ata cabos y muere en el desierto a manos de la banda de Jack, que se queda con casi todo el dinero y esclaviza a Jesse. Walter vuelve de su escondite, lo libera y muere en un laboratorio, herido por su propia trampa.</p>
+            </details>
+          </div>
+          <div class="trailer"><a class="trailer-link" href="https://www.youtube.com/watch?v=3oFofYisAko" data-video-id="3oFofYisAko" data-video-title="Tráiler de la temporada 5"><span class="visually-hidden">Tráiler de la temporada 5</span><img src="assets/images/trailer-5.webp" width="960" height="540" loading="lazy" alt=""><span aria-hidden="true">Ver el tráiler</span></a></div>
+        </article>
+      </section>
+
+      <section class="section cast" id="reparto" aria-labelledby="reparto-titulo">
+        <div class="cast-head">
+          <h2 class="section-title" id="reparto-titulo">Reparto</h2>
+          <div class="filters" role="group" aria-label="Filtrar personajes por su relación con Walter" hidden>
+            <button type="button" data-filter="todos" aria-pressed="true">Todos</button>
+            <button type="button" data-filter="familia" aria-pressed="false">Familia</button>
+            <button type="button" data-filter="socios" aria-pressed="false">Socios</button>
+            <button type="button" data-filter="rivales" aria-pressed="false">Rivales</button>
+          </div>
+          <p class="visually-hidden" id="reparto-estado" role="status"></p>
+        </div>
+
+        <ul class="cast-list">
+          <li data-groups="familia">
+            <img src="assets/images/walter-white.webp" width="600" height="800" loading="lazy" alt="Walter White">
+            <div class="cast-caption">
+              <h3>Walter White</h3>
+              <p class="actor">Bryan Cranston</p>
+              <p>Químico brillante y profesor frustrado. Dice que todo lo hace por su familia.</p>
+            </div>
+          </li>
+          <li data-groups="socios">
+            <img src="assets/images/jesse-pinkman.webp" width="600" height="800" loading="lazy" alt="Jesse Pinkman">
+            <div class="cast-caption">
+              <h3>Jesse Pinkman</h3>
+              <p class="actor">Aaron Paul</p>
+              <p>Exalumno de Walter y su primer socio. Es quien más carga con la culpa.</p>
+            </div>
+          </li>
+          <li data-groups="familia">
+            <img src="assets/images/skyler-white.webp" width="600" height="800" loading="lazy" alt="Skyler White">
+            <div class="cast-caption">
+              <h3>Skyler White</h3>
+              <p class="actor">Anna Gunn</p>
+              <p>Mujer de Walter. Lleva las cuentas y nota antes que nadie que no cuadran.</p>
+            </div>
+          </li>
+          <li data-groups="familia rivales">
+            <img src="assets/images/hank-schrader.webp" width="600" height="800" loading="lazy" alt="Hank Schrader">
+            <div class="cast-caption">
+              <h3>Hank Schrader</h3>
+              <p class="actor">Dean Norris</p>
+              <p>Agente de la DEA y cuñado de Walter. Persigue a Heisenberg sin saber que cena con él.</p>
+            </div>
+          </li>
+          <li data-groups="socios">
+            <img src="assets/images/saul-goodman.webp" width="600" height="800" loading="lazy" alt="Saul Goodman">
+            <div class="cast-caption">
+              <h3>Saul Goodman</h3>
+              <p class="actor">Bob Odenkirk</p>
+              <p>Abogado de anuncio barato con un contacto para cada problema.</p>
+            </div>
+          </li>
+          <li data-groups="socios rivales">
+            <img src="assets/images/gus-fring.webp" width="600" height="800" loading="lazy" alt="Gus Fring">
+            <div class="cast-caption">
+              <h3>Gus Fring</h3>
+              <p class="actor">Giancarlo Esposito</p>
+              <p>Empresario modélico de cara al público y el distribuidor más prudente del suroeste.</p>
+            </div>
+          </li>
+          <li data-groups="socios">
+            <img src="assets/images/mike-ehrmantraut.webp" width="600" height="800" loading="lazy" alt="Mike Ehrmantraut">
+            <div class="cast-caption">
+              <h3>Mike Ehrmantraut</h3>
+              <p class="actor">Jonathan Banks</p>
+              <p>Expolicía que resuelve los problemas de Gus con mucha calma y pocas palabras.</p>
+            </div>
+          </li>
+          <li data-groups="rivales">
+            <img src="assets/images/hector-salamanca.webp" width="600" height="800" loading="lazy" alt="Héctor Salamanca">
+            <div class="cast-caption">
+              <h3>Héctor Salamanca</h3>
+              <p class="actor">Mark Margolis</p>
+              <p>Antiguo jefe del cártel. No puede hablar y se comunica con un timbre.</p>
+            </div>
+          </li>
+          <li data-groups="socios">
+            <img src="assets/images/todd-alquist.webp" width="600" height="800" loading="lazy" alt="Todd Alquist">
+            <div class="cast-caption">
+              <h3>Todd Alquist</h3>
+              <p class="actor">Jesse Plemons</p>
+              <p>Educado, servicial y sin ningún remordimiento. Llega en la última temporada.</p>
+            </div>
+          </li>
+          <li data-groups="creador">
+            <img src="assets/images/vince-gilligan.webp" width="600" height="800" loading="lazy" alt="Vince Gilligan">
+            <div class="cast-caption">
+              <h3>Vince Gilligan</h3>
+              <p class="actor">Creador de la serie</p>
+              <p>Quiso contar cómo un protagonista corriente acaba siendo el villano.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" id="extra" aria-labelledby="extra-titulo">
+        <h2 class="section-title" id="extra-titulo">Contenido extra</h2>
+
+        <article class="card season">
+          <h3 class="work-title">Better Call Saul</h3>
+          <div class="season-text">
+            <p class="facts">2015 a 2022, 6 temporadas</p>
+            <p>Antes de ser <strong>Saul Goodman</strong> se llamaba Jimmy McGill y quería ser un buen abogado. La precuela cuenta cómo dejó de intentarlo, entre la sombra de su hermano Chuck y su historia con Kim Wexler. También explica de dónde sale Mike.</p>
+          </div>
+          <div class="trailer"><a class="trailer-link" href="https://www.youtube.com/watch?v=NWbrE9HxucA" data-video-id="NWbrE9HxucA" data-video-title="Tráiler de Better Call Saul"><span class="visually-hidden">Tráiler de Better Call Saul</span><img src="assets/images/trailer-better-call-saul.webp" width="960" height="540" loading="lazy" alt=""><span aria-hidden="true">Ver el tráiler</span></a></div>
+        </article>
+
+        <article class="card season">
+          <h3 class="work-title">El Camino</h3>
+          <div class="season-text">
+            <p class="facts">2019, película</p>
+            <p>Empieza justo donde termina el último episodio, así que déjala para el final. <strong>Vince Gilligan</strong> escribe y dirige este epílogo sobre un personaje que intenta empezar de cero.</p>
+          </div>
+          <div class="trailer"><a class="trailer-link" href="https://www.youtube.com/watch?v=Bi3mMWw_cJ4" data-video-id="Bi3mMWw_cJ4" data-video-title="Tráiler de El Camino"><span class="visually-hidden">Tráiler de El Camino</span><img src="assets/images/trailer-el-camino.webp" width="960" height="540" loading="lazy" alt=""><span aria-hidden="true">Ver el tráiler</span></a></div>
+        </article>
+      </section>
+
+      <section class="section" id="voto" aria-labelledby="voto-titulo" hidden>
+        <h2 class="section-title" id="voto-titulo">Tu voto</h2>
+        <form class="card vote">
+          <fieldset>
+            <legend>¿Quién es tu personaje favorito?</legend>
+            <div class="vote-options">
+              <label><input type="radio" name="personaje" value="Walter White"><span>Walter White</span></label>
+              <label><input type="radio" name="personaje" value="Jesse Pinkman"><span>Jesse Pinkman</span></label>
+              <label><input type="radio" name="personaje" value="Skyler White"><span>Skyler White</span></label>
+              <label><input type="radio" name="personaje" value="Saul Goodman"><span>Saul Goodman</span></label>
+              <label><input type="radio" name="personaje" value="Gus Fring"><span>Gus Fring</span></label>
+              <label><input type="radio" name="personaje" value="Mike Ehrmantraut"><span>Mike Ehrmantraut</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>¿Con qué temporada te quedas?</legend>
+            <div class="vote-options">
+              <label><input type="radio" name="temporada" value="1"><span>1</span></label>
+              <label><input type="radio" name="temporada" value="2"><span>2</span></label>
+              <label><input type="radio" name="temporada" value="3"><span>3</span></label>
+              <label><input type="radio" name="temporada" value="4"><span>4</span></label>
+              <label><input type="radio" name="temporada" value="5"><span>5</span></label>
+            </div>
+          </fieldset>
+          <p class="vote-status" role="status">Tus respuestas se guardan solo en este navegador.</p>
+        </form>
+      </section>
+
+      <section class="section project" id="proyecto" aria-labelledby="proyecto-titulo">
+        <h2 class="section-title" id="proyecto-titulo">El proyecto</h2>
+        <div class="project-text">
+          <p>La primera versión fue un trabajo de clase en equipo, en 2024, durante el primer curso de DAW. Eran nueve páginas de HTML y CSS con la cabecera repetida en cada una, y en el móvil los textos se pisaban.</p>
+          <p>Esta versión conserva su personalidad y rehace lo demás: la estructura, los textos y el código. Usa HTML, CSS y JavaScript sin librerías, se lee en cualquier pantalla, se maneja con teclado y no carga nada de YouTube hasta que abres un tráiler.</p>
+          <p><a href="https://github.com/JoshuaE16">Joshua Mafla en GitHub</a></p>
+        </div>
+      </section>
+    </div>
   </main>
 
   <footer class="site-footer">
+    <p><strong>Hecho por Joshua Mafla</strong></p>
     <p>Proyecto de fan, no oficial y sin ánimo de lucro. Breaking Bad, Better Call Saul y El Camino pertenecen a sus respectivos titulares, que no han participado en esta web ni la respaldan.</p>
   </footer>
 </body>
