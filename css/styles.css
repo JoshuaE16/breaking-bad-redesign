@@ -443,7 +443,7 @@ h2, h3, legend { line-height: 1.1; text-wrap: balance; }
 
 @media (max-width: 40rem) {
   :root { --gutter: 1rem; }
-  .hero img { height: 50svh; min-height: 20rem; object-position: 88% 50%; mask: none; }
+  .hero img { height: 50svh; min-height: 20rem; object-position: 100% 50%; mask: none; }
   .season { grid-template-columns: minmax(0, 1fr); }
   .season .trailer { grid-column: 1; }
   .season-title { display: flex; align-items: center; justify-content: space-between; font-size: 2.25rem; }
