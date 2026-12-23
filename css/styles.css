@@ -76,8 +76,7 @@ h2, h3, legend { line-height: 1.1; text-wrap: balance; }
   transition: background-color .2s, color .2s;
 }
 .button:active, .filters button:active, .vote label:active { scale: .97; }
-.button:hover, .button-green { background: var(--green); color: var(--white); }
-.button-green:hover { background: var(--black); }
+.button:hover { background: var(--green); color: var(--white); }
 
 /* ---------- Cabecera ---------- */
 
@@ -174,6 +173,7 @@ h2, h3, legend { line-height: 1.1; text-wrap: balance; }
 .work-title { font-size: clamp(2.75rem, 4vw, 4rem); letter-spacing: -.015em; }
 
 .season-text { display: grid; gap: .75rem; max-width: 40rem; font-size: 1.1875rem; }
+.spoiler p + p { margin-top: .75rem; }
 .facts { font-weight: 600; }
 
 .spoiler summary { width: fit-content; padding-block: .25rem; font-weight: 600; cursor: pointer; }
