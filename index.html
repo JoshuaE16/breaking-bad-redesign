@@ -34,9 +34,15 @@
     <section class="hero" id="inicio">
       <h1 class="visually-hidden">Breaking Bad, guía de un fan</h1>
       <img src="assets/images/portada.webp" width="1920" height="1080" alt="Primer plano de Walter White, con gafas y perilla, sobre fondo amarillo" fetchpriority="high">
+      <canvas class="smoke" aria-hidden="true"></canvas>
+      <button class="button smoke-toggle" type="button" hidden>Parar el humo</button>
     </section>
 
     <div class="page">
+      <div class="ticker" aria-hidden="true">
+        <p><span>Walter White</span><span>Jesse Pinkman</span><span>Skyler White</span><span>Hank Schrader</span><span>Saul Goodman</span><span>Gus Fring</span><span>Mike Ehrmantraut</span></p>
+      </div>
+
       <section class="section" id="serie" aria-labelledby="serie-titulo">
         <h2 class="section-title" id="serie-titulo">La serie</h2>
         <div class="card intro">
@@ -47,77 +53,90 @@
             <p>Aquí tienes las cinco temporadas y sus personajes. Los spoilers están cerrados hasta que tú los abras.</p>
             <a class="button button-green" href="#temporadas">Ver las temporadas</a>
           </div>
-          <img class="poster" src="assets/images/cartel.webp" width="800" height="1200" loading="lazy" alt="Cartel de la serie: Walter White sentado con un mono amarillo entre bidones verdes y fajos de billetes">
+          <div class="poster" data-tilt><img src="assets/images/cartel.webp" width="800" height="1200" loading="lazy" alt="Cartel de la serie: Walter White sentado con un mono amarillo entre bidones verdes y fajos de billetes"></div>
         </div>
       </section>
 
       <section class="section" id="temporadas" aria-labelledby="temporadas-titulo">
         <h2 class="section-title" id="temporadas-titulo">Temporadas</h2>
 
-        <article class="card season" id="temporada-1" aria-labelledby="t1">
-          <h3 class="season-title" id="t1">Temporada <span>1</span></h3>
-          <div class="season-text">
-            <p class="facts">2008, 7 episodios</p>
-            <p>Walter White da clases en un instituto de Albuquerque y completa el sueldo en un lavadero de coches. Cuando le diagnostican un cáncer de pulmón, busca a Jesse Pinkman, un antiguo alumno que conoce el mercado de la droga, y le propone fabricar juntos.</p>
-            <details class="spoiler">
-              <summary>Leer con spoilers</summary>
-              <p>Los primeros compradores intentan matarlos y Walter acaba matando a Krazy-8, su primera decisión sin retorno. Necesitan un distribuidor con más alcance y lo encuentran en Tuco Salamanca, tan rentable como imprevisible.</p>
-            </details>
-          </div>
-          <div class="trailer"><a class="trailer-link" href="https://www.youtube.com/watch?v=HhesaQXLuRY" data-video-id="HhesaQXLuRY" data-video-title="Tráiler de la temporada 1"><span class="visually-hidden">Tráiler de la temporada 1</span><img src="assets/images/trailer-1.webp" width="960" height="540" loading="lazy" alt=""><span aria-hidden="true">Ver el tráiler</span></a></div>
-        </article>
+        <div class="seasons">
+          <div class="seasons-pin">
+            <div class="seasons-track" tabindex="0" role="group" aria-label="Las cinco temporadas">
+            <article class="card season" id="temporada-1" aria-labelledby="t1">
+              <h3 class="season-title" id="t1">Temporada <span>1</span></h3>
+              <div class="season-text">
+                <p class="facts">2008, 7 episodios</p>
+                <p>Walter White da clases en un instituto de Albuquerque y completa el sueldo en un lavadero de coches. Cuando le diagnostican un cáncer de pulmón, busca a Jesse Pinkman, un antiguo alumno que conoce el mercado de la droga, y le propone fabricar juntos.</p>
+                <details class="spoiler">
+                  <summary>Leer con spoilers</summary>
+                  <p>Los primeros compradores intentan matarlos y Walter acaba matando a Krazy-8, su primera decisión sin retorno. Necesitan un distribuidor con más alcance y lo encuentran en Tuco Salamanca, tan rentable como imprevisible.</p>
+                </details>
+              </div>
+              <div class="trailer"><a class="trailer-link" href="https://www.youtube.com/watch?v=HhesaQXLuRY" data-video-id="HhesaQXLuRY" data-video-title="Tráiler de la temporada 1"><span class="visually-hidden">Tráiler de la temporada 1</span><img src="assets/images/trailer-1.webp" width="960" height="540" loading="lazy" alt=""><span aria-hidden="true">Ver el tráiler</span></a></div>
+            </article>
 
-        <article class="card season" id="temporada-2" aria-labelledby="t2">
-          <h3 class="season-title" id="t2">Temporada <span>2</span></h3>
-          <div class="season-text">
-            <p class="facts">2009, 13 episodios</p>
-            <p>El negocio crece y las mentiras en casa también. Hank, cuñado de Walter y agente de la DEA, sigue el rastro de una metanfetamina azul de una pureza que nunca había visto. Jesse conoce a Jane, su vecina, y aparece un abogado llamado Saul Goodman.</p>
-            <details class="spoiler">
-              <summary>Leer con spoilers</summary>
-              <p>Walter ve a Jane ahogarse durante una sobredosis y no la ayuda. El padre de ella, controlador aéreo, vuelve al trabajo hundido por el duelo y dos aviones chocan sobre la ciudad.</p>
-            </details>
-          </div>
-          <div class="trailer"><a class="trailer-link" href="https://www.youtube.com/watch?v=zfyd2D3-Koo" data-video-id="zfyd2D3-Koo" data-video-title="Tráiler de la temporada 2"><span class="visually-hidden">Tráiler de la temporada 2</span><img src="assets/images/trailer-2.webp" width="960" height="540" loading="lazy" alt=""><span aria-hidden="true">Ver el tráiler</span></a></div>
-        </article>
+            <article class="card season" id="temporada-2" aria-labelledby="t2">
+              <h3 class="season-title" id="t2">Temporada <span>2</span></h3>
+              <div class="season-text">
+                <p class="facts">2009, 13 episodios</p>
+                <p>El negocio crece y las mentiras en casa también. Hank, cuñado de Walter y agente de la DEA, sigue el rastro de una metanfetamina azul de una pureza que nunca había visto. Jesse conoce a Jane, su vecina, y aparece un abogado llamado Saul Goodman.</p>
+                <details class="spoiler">
+                  <summary>Leer con spoilers</summary>
+                  <p>Walter ve a Jane ahogarse durante una sobredosis y no la ayuda. El padre de ella, controlador aéreo, vuelve al trabajo hundido por el duelo y dos aviones chocan sobre la ciudad.</p>
+                </details>
+              </div>
+              <div class="trailer"><a class="trailer-link" href="https://www.youtube.com/watch?v=zfyd2D3-Koo" data-video-id="zfyd2D3-Koo" data-video-title="Tráiler de la temporada 2"><span class="visually-hidden">Tráiler de la temporada 2</span><img src="assets/images/trailer-2.webp" width="960" height="540" loading="lazy" alt=""><span aria-hidden="true">Ver el tráiler</span></a></div>
+            </article>
 
-        <article class="card season" id="temporada-3" aria-labelledby="t3">
-          <h3 class="season-title" id="t3">Temporada <span>3</span></h3>
-          <div class="season-text">
-            <p class="facts">2010, 13 episodios</p>
-            <p>Walter quiere dejarlo, pero Gus Fring, dueño de una cadena de restaurantes de pollo, le ofrece un laboratorio profesional y un sueldo enorme. Mientras tanto, dos primos de Tuco cruzan la frontera buscando a alguien.</p>
-            <details class="spoiler">
-              <summary>Leer con spoilers</summary>
-              <p>Skyler descubre a qué se dedica su marido y le pide el divorcio. Los primos atacan a Hank, que sobrevive malherido. Cuando Gus decide prescindir de Walter, este manda a Jesse a matar a Gale, el único químico que podía sustituirlo.</p>
-            </details>
-          </div>
-          <div class="trailer"><a class="trailer-link" href="https://www.youtube.com/watch?v=cR2K5-5M0XE" data-video-id="cR2K5-5M0XE" data-video-title="Tráiler de la temporada 3"><span class="visually-hidden">Tráiler de la temporada 3</span><img src="assets/images/trailer-3.webp" width="960" height="540" loading="lazy" alt=""><span aria-hidden="true">Ver el tráiler</span></a></div>
-        </article>
+            <article class="card season" id="temporada-3" aria-labelledby="t3">
+              <h3 class="season-title" id="t3">Temporada <span>3</span></h3>
+              <div class="season-text">
+                <p class="facts">2010, 13 episodios</p>
+                <p>Walter quiere dejarlo, pero Gus Fring, dueño de una cadena de restaurantes de pollo, le ofrece un laboratorio profesional y un sueldo enorme. Mientras tanto, dos primos de Tuco cruzan la frontera buscando a alguien.</p>
+                <details class="spoiler">
+                  <summary>Leer con spoilers</summary>
+                  <p>Skyler descubre a qué se dedica su marido y le pide el divorcio. Los primos atacan a Hank, que sobrevive malherido. Cuando Gus decide prescindir de Walter, este manda a Jesse a matar a Gale, el único químico que podía sustituirlo.</p>
+                </details>
+              </div>
+              <div class="trailer"><a class="trailer-link" href="https://www.youtube.com/watch?v=cR2K5-5M0XE" data-video-id="cR2K5-5M0XE" data-video-title="Tráiler de la temporada 3"><span class="visually-hidden">Tráiler de la temporada 3</span><img src="assets/images/trailer-3.webp" width="960" height="540" loading="lazy" alt=""><span aria-hidden="true">Ver el tráiler</span></a></div>
+            </article>
 
-        <article class="card season" id="temporada-4" aria-labelledby="t4">
-          <h3 class="season-title" id="t4">Temporada <span>4</span></h3>
-          <div class="season-text">
-            <p class="facts">2011, 13 episodios</p>
-            <p>Walter y Gus trabajan juntos y se temen. Gus empieza a ganarse a Jesse con la ayuda de Mike, su hombre de confianza, y Walter comprende que en cuanto deje de ser imprescindible estará muerto.</p>
-            <details class="spoiler">
-              <summary>Leer con spoilers</summary>
-              <p>Walter envenena a un niño para recuperar a Jesse y convence a Héctor Salamanca de que se sacrifique: una bomba en su silla de ruedas mata a Gus en la residencia de ancianos.</p>
-            </details>
-          </div>
-          <div class="trailer"><a class="trailer-link" href="https://www.youtube.com/watch?v=WcUmzPcQEJo" data-video-id="WcUmzPcQEJo" data-video-title="Tráiler de la temporada 4"><span class="visually-hidden">Tráiler de la temporada 4</span><img src="assets/images/trailer-4.webp" width="960" height="540" loading="lazy" alt=""><span aria-hidden="true">Ver el tráiler</span></a></div>
-        </article>
+            <article class="card season" id="temporada-4" aria-labelledby="t4">
+              <h3 class="season-title" id="t4">Temporada <span>4</span></h3>
+              <div class="season-text">
+                <p class="facts">2011, 13 episodios</p>
+                <p>Walter y Gus trabajan juntos y se temen. Gus empieza a ganarse a Jesse con la ayuda de Mike, su hombre de confianza, y Walter comprende que en cuanto deje de ser imprescindible estará muerto.</p>
+                <details class="spoiler">
+                  <summary>Leer con spoilers</summary>
+                  <p>Walter envenena a un niño para recuperar a Jesse y convence a Héctor Salamanca de que se sacrifique: una bomba en su silla de ruedas mata a Gus en la residencia de ancianos.</p>
+                </details>
+              </div>
+              <div class="trailer"><a class="trailer-link" href="https://www.youtube.com/watch?v=WcUmzPcQEJo" data-video-id="WcUmzPcQEJo" data-video-title="Tráiler de la temporada 4"><span class="visually-hidden">Tráiler de la temporada 4</span><img src="assets/images/trailer-4.webp" width="960" height="540" loading="lazy" alt=""><span aria-hidden="true">Ver el tráiler</span></a></div>
+            </article>
 
-        <article class="card season" id="temporada-5" aria-labelledby="t5">
-          <h3 class="season-title" id="t5">Temporada <span>5</span></h3>
-          <div class="season-text">
-            <p class="facts">2012 y 2013, 16 episodios</p>
-            <p>Sin nadie por encima, Walter monta su propia operación y se hace llamar Heisenberg. Ya no necesita el dinero. Lo que queda por ver es cuánto está dispuesto a perder y quién lo descubrirá primero.</p>
-            <details class="spoiler">
-              <summary>Leer con spoilers</summary>
-              <p>Hank ata cabos y muere en el desierto a manos de la banda de Jack, que se queda con casi todo el dinero y esclaviza a Jesse. Walter vuelve de su escondite, lo libera y muere en un laboratorio, herido por su propia trampa.</p>
-            </details>
+            <article class="card season" id="temporada-5" aria-labelledby="t5">
+              <h3 class="season-title" id="t5">Temporada <span>5</span></h3>
+              <div class="season-text">
+                <p class="facts">2012 y 2013, 16 episodios</p>
+                <p>Sin nadie por encima, Walter monta su propia operación y se hace llamar Heisenberg. Ya no necesita el dinero. Lo que queda por ver es cuánto está dispuesto a perder y quién lo descubrirá primero.</p>
+                <details class="spoiler">
+                  <summary>Leer con spoilers</summary>
+                  <p>Hank ata cabos y muere en el desierto a manos de la banda de Jack, que se queda con casi todo el dinero y esclaviza a Jesse. Walter vuelve de su escondite, lo libera y muere en un laboratorio, herido por su propia trampa.</p>
+                </details>
+              </div>
+              <div class="trailer"><a class="trailer-link" href="https://www.youtube.com/watch?v=3oFofYisAko" data-video-id="3oFofYisAko" data-video-title="Tráiler de la temporada 5"><span class="visually-hidden">Tráiler de la temporada 5</span><img src="assets/images/trailer-5.webp" width="960" height="540" loading="lazy" alt=""><span aria-hidden="true">Ver el tráiler</span></a></div>
+            </article>
+            </div>
+            <div class="seasons-nav" role="group" aria-label="Ir a una temporada" hidden>
+              <button type="button" data-season="1"><span class="visually-hidden">Temporada </span>1</button>
+              <button type="button" data-season="2"><span class="visually-hidden">Temporada </span>2</button>
+              <button type="button" data-season="3"><span class="visually-hidden">Temporada </span>3</button>
+              <button type="button" data-season="4"><span class="visually-hidden">Temporada </span>4</button>
+              <button type="button" data-season="5"><span class="visually-hidden">Temporada </span>5</button>
+            </div>
           </div>
-          <div class="trailer"><a class="trailer-link" href="https://www.youtube.com/watch?v=3oFofYisAko" data-video-id="3oFofYisAko" data-video-title="Tráiler de la temporada 5"><span class="visually-hidden">Tráiler de la temporada 5</span><img src="assets/images/trailer-5.webp" width="960" height="540" loading="lazy" alt=""><span aria-hidden="true">Ver el tráiler</span></a></div>
-        </article>
+        </div>
       </section>
 
       <section class="section cast" id="reparto" aria-labelledby="reparto-titulo">
@@ -134,7 +153,7 @@
 
         <ul class="cast-list">
           <li data-groups="familia">
-            <img src="assets/images/walter-white.webp" width="600" height="800" loading="lazy" alt="Walter White">
+            <div class="portrait" data-tilt><img src="assets/images/walter-white.webp" width="600" height="800" loading="lazy" alt="Walter White"></div>
             <div class="cast-caption">
               <h3>Walter White</h3>
               <p class="actor">Bryan Cranston</p>
@@ -142,7 +161,7 @@
             </div>
           </li>
           <li data-groups="socios">
-            <img src="assets/images/jesse-pinkman.webp" width="600" height="800" loading="lazy" alt="Jesse Pinkman">
+            <div class="portrait" data-tilt><img src="assets/images/jesse-pinkman.webp" width="600" height="800" loading="lazy" alt="Jesse Pinkman"></div>
             <div class="cast-caption">
               <h3>Jesse Pinkman</h3>
               <p class="actor">Aaron Paul</p>
@@ -150,7 +169,7 @@
             </div>
           </li>
           <li data-groups="familia">
-            <img src="assets/images/skyler-white.webp" width="600" height="800" loading="lazy" alt="Skyler White">
+            <div class="portrait" data-tilt><img src="assets/images/skyler-white.webp" width="600" height="800" loading="lazy" alt="Skyler White"></div>
             <div class="cast-caption">
               <h3>Skyler White</h3>
               <p class="actor">Anna Gunn</p>
@@ -158,7 +177,7 @@
             </div>
           </li>
           <li data-groups="familia rivales">
-            <img src="assets/images/hank-schrader.webp" width="600" height="800" loading="lazy" alt="Hank Schrader">
+            <div class="portrait" data-tilt><img src="assets/images/hank-schrader.webp" width="600" height="800" loading="lazy" alt="Hank Schrader"></div>
             <div class="cast-caption">
               <h3>Hank Schrader</h3>
               <p class="actor">Dean Norris</p>
@@ -166,7 +185,7 @@
             </div>
           </li>
           <li data-groups="socios">
-            <img src="assets/images/saul-goodman.webp" width="600" height="800" loading="lazy" alt="Saul Goodman">
+            <div class="portrait" data-tilt><img src="assets/images/saul-goodman.webp" width="600" height="800" loading="lazy" alt="Saul Goodman"></div>
             <div class="cast-caption">
               <h3>Saul Goodman</h3>
               <p class="actor">Bob Odenkirk</p>
@@ -174,7 +193,7 @@
             </div>
           </li>
           <li data-groups="socios rivales">
-            <img src="assets/images/gus-fring.webp" width="600" height="800" loading="lazy" alt="Gus Fring">
+            <div class="portrait" data-tilt><img src="assets/images/gus-fring.webp" width="600" height="800" loading="lazy" alt="Gus Fring"></div>
             <div class="cast-caption">
               <h3>Gus Fring</h3>
               <p class="actor">Giancarlo Esposito</p>
@@ -182,7 +201,7 @@
             </div>
           </li>
           <li data-groups="socios">
-            <img src="assets/images/mike-ehrmantraut.webp" width="600" height="800" loading="lazy" alt="Mike Ehrmantraut">
+            <div class="portrait" data-tilt><img src="assets/images/mike-ehrmantraut.webp" width="600" height="800" loading="lazy" alt="Mike Ehrmantraut"></div>
             <div class="cast-caption">
               <h3>Mike Ehrmantraut</h3>
               <p class="actor">Jonathan Banks</p>
@@ -190,7 +209,7 @@
             </div>
           </li>
           <li data-groups="rivales">
-            <img src="assets/images/hector-salamanca.webp" width="600" height="800" loading="lazy" alt="Héctor Salamanca">
+            <div class="portrait" data-tilt><img src="assets/images/hector-salamanca.webp" width="600" height="800" loading="lazy" alt="Héctor Salamanca"></div>
             <div class="cast-caption">
               <h3>Héctor Salamanca</h3>
               <p class="actor">Mark Margolis</p>
@@ -198,7 +217,7 @@
             </div>
           </li>
           <li data-groups="socios">
-            <img src="assets/images/todd-alquist.webp" width="600" height="800" loading="lazy" alt="Todd Alquist">
+            <div class="portrait" data-tilt><img src="assets/images/todd-alquist.webp" width="600" height="800" loading="lazy" alt="Todd Alquist"></div>
             <div class="cast-caption">
               <h3>Todd Alquist</h3>
               <p class="actor">Jesse Plemons</p>
@@ -206,7 +225,7 @@
             </div>
           </li>
           <li data-groups="creador">
-            <img src="assets/images/vince-gilligan.webp" width="600" height="800" loading="lazy" alt="Vince Gilligan">
+            <div class="portrait" data-tilt><img src="assets/images/vince-gilligan.webp" width="600" height="800" loading="lazy" alt="Vince Gilligan"></div>
             <div class="cast-caption">
               <h3>Vince Gilligan</h3>
               <p class="actor">Creador de la serie</p>
@@ -243,18 +262,18 @@
         <form class="card vote">
           <fieldset>
             <legend>¿Quién es tu personaje favorito?</legend>
-            <div class="vote-options">
-              <label><input type="radio" name="personaje" value="Walter White"><span>Walter White</span></label>
-              <label><input type="radio" name="personaje" value="Jesse Pinkman"><span>Jesse Pinkman</span></label>
-              <label><input type="radio" name="personaje" value="Skyler White"><span>Skyler White</span></label>
-              <label><input type="radio" name="personaje" value="Saul Goodman"><span>Saul Goodman</span></label>
-              <label><input type="radio" name="personaje" value="Gus Fring"><span>Gus Fring</span></label>
-              <label><input type="radio" name="personaje" value="Mike Ehrmantraut"><span>Mike Ehrmantraut</span></label>
+            <div class="vote-photos">
+              <label><input type="radio" name="personaje" value="Walter White"><span><img src="assets/images/walter-white.webp" width="600" height="800" loading="lazy" alt="">Walter White</span></label>
+              <label><input type="radio" name="personaje" value="Jesse Pinkman"><span><img src="assets/images/jesse-pinkman.webp" width="600" height="800" loading="lazy" alt="">Jesse Pinkman</span></label>
+              <label><input type="radio" name="personaje" value="Skyler White"><span><img src="assets/images/skyler-white.webp" width="600" height="800" loading="lazy" alt="">Skyler White</span></label>
+              <label><input type="radio" name="personaje" value="Saul Goodman"><span><img src="assets/images/saul-goodman.webp" width="600" height="800" loading="lazy" alt="">Saul Goodman</span></label>
+              <label><input type="radio" name="personaje" value="Gus Fring"><span><img src="assets/images/gus-fring.webp" width="600" height="800" loading="lazy" alt="">Gus Fring</span></label>
+              <label><input type="radio" name="personaje" value="Mike Ehrmantraut"><span><img src="assets/images/mike-ehrmantraut.webp" width="600" height="800" loading="lazy" alt="">Mike Ehrmantraut</span></label>
             </div>
           </fieldset>
           <fieldset>
             <legend>¿Con qué temporada te quedas?</legend>
-            <div class="vote-options">
+            <div class="vote-numbers">
               <label><input type="radio" name="temporada" value="1"><span>1</span></label>
               <label><input type="radio" name="temporada" value="2"><span>2</span></label>
               <label><input type="radio" name="temporada" value="3"><span>3</span></label>

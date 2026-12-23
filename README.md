@@ -11,6 +11,8 @@ Se mantiene la identidad de la web original: portada amarilla, cabecera negra, t
 ## Técnica
 
 - HTML, CSS y JavaScript (módulos ES), sin dependencias ni compilación.
+- Movimiento sin librerías: animaciones CSS ligadas al scroll, View Transitions y Web Animations. Si el navegador no admite alguna, se ve el estado final.
+- Las temporadas avanzan con el scroll en pantallas grandes y son un carrusel táctil en el resto.
 - Funciona sin JavaScript: los tráilers son enlaces, el reparto se ve completo y los spoilers usan `<details>`.
 - YouTube no se carga hasta que se abre un tráiler.
 - Adaptada a móvil, navegable con teclado y respeta `prefers-reduced-motion`.
@@ -31,6 +33,11 @@ css/styles.css
 js/main.js               arranque
 js/trailers.js           reproductor bajo demanda
 js/character-filter.js   filtro de personajes
+js/season-scroller.js    temporadas en horizontal, ligadas al scroll
+js/section-spy.js        sección activa en el menú
+js/smoke.js              humo de la portada (canvas)
+js/tilt.js               inclinación de retratos y portada
+js/utils.js              funciones compartidas
 js/vote.js               votos guardados en localStorage
 assets/fonts/            Oswald (licencia OFL)
 assets/images/           imágenes de la serie, propiedad de sus titulares
