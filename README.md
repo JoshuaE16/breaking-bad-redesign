@@ -2,6 +2,16 @@
 
 Web no oficial sobre *Breaking Bad*: las cinco temporadas, sus personajes, *Better Call Saul* y *El Camino*, con los spoilers cerrados hasta que el lector los abre.
 
+**[Ver la web](https://joshuae16.github.io/breaking-bad-redesign/)**
+
+[![Portada de la web: Walter White sobre fondo amarillo](docs/portada.jpg)](https://joshuae16.github.io/breaking-bad-redesign/)
+
+| Temporadas | Reparto |
+| --- | --- |
+| ![Ficha de la temporada 3 con su resumen y su tráiler](docs/temporadas.jpg) | ![Reparto con filtros por familia, socios y rivales](docs/reparto.jpg) |
+
+> **In English:** an unofficial *Breaking Bad* fan site covering the five seasons, the characters, *Better Call Saul* and *El Camino*, with spoilers hidden until you open them. It began as a team assignment in 2024; this redesign rebuilds the structure, copy and code in plain HTML, CSS and JavaScript, with no dependencies. The site is in Spanish.
+
 La primera versión fue un trabajo de clase en equipo (1.º de DAW, 2024). Este rediseño conserva su personalidad y rehace la estructura, los textos y el código.
 
 ## Diseño
